@@ -18,7 +18,7 @@ entries:
         skips:
           - policy-controller-operator.v1.0.0
       - name: policy-controller-operator.v1.1.0
-        replaces: policy-controller-operator.v1.0.4
+        replaces: policy-controller-operator.v1.0.5
         skipRange: '>=1.0.0 <1.1.0'
       - name: policy-controller-operator.v1.0.3
         replaces: policy-controller-operator.v1.0.2
@@ -33,6 +33,8 @@ entries:
       - name: policy-controller-operator.v1.1.3
         replaces: policy-controller-operator.v1.1.2
         skipRange: '>=1.0.0 <1.1.3'
+      - name: policy-controller-operator.v1.0.5
+        replaces: policy-controller-operator.v1.0.4
     name: stable
     package: policy-controller-operator
     schema: olm.channel
@@ -51,6 +53,8 @@ entries:
         replaces: policy-controller-operator.v1.0.2
       - name: policy-controller-operator.v1.0.4
         replaces: policy-controller-operator.v1.0.3
+      - name: policy-controller-operator.v1.0.5
+        replaces: policy-controller-operator.v1.0.4
     name: stable-v1.0
     package: policy-controller-operator
     schema: olm.channel
@@ -112,4 +116,7 @@ entries:
           schema: olm.bundle
     package: policy-controller-operator
     schema: olm.deprecations
+  - image: registry.redhat.io/rhtas/policy-controller-operator-bundle@sha256:7e9e7dc347b78ebe7d5dccfd4332bfa1eec5760893539ec95c58d262062456da
+    name: policy-controller-operator.v1.0.5
+    schema: olm.bundle
 schema: olm.template.basic
