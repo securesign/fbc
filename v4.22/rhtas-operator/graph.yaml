@@ -16,7 +16,7 @@ entries:
         replaces: rhtas-operator.v1.4.2
         skipRange: '>=1.3.0 <1.4.3'
       - name: rhtas-operator.v1.5.0
-        replaces: rhtas-operator.v1.4.5
+        replaces: rhtas-operator.v1.4.6
         skipRange: '>=1.4.0 <1.5.0'
       - name: rhtas-operator.v1.4.4
         replaces: rhtas-operator.v1.4.3
@@ -30,6 +30,9 @@ entries:
       - name: rhtas-operator.v1.5.2
         replaces: rhtas-operator.v1.5.1
         skipRange: '>=1.4.0 <1.5.2'
+      - name: rhtas-operator.v1.4.6
+        replaces: rhtas-operator.v1.4.5
+        skipRange: '>=1.3.0 <1.4.6'
     name: stable
     package: rhtas-operator
     schema: olm.channel
@@ -48,6 +51,9 @@ entries:
       - name: rhtas-operator.v1.4.5
         replaces: rhtas-operator.v1.4.4
         skipRange: '>=1.3.0 <1.4.5'
+      - name: rhtas-operator.v1.4.6
+        replaces: rhtas-operator.v1.4.5
+        skipRange: '>=1.3.0 <1.4.6'
     name: stable-v1.4
     package: rhtas-operator
     schema: olm.channel
@@ -77,5 +83,8 @@ entries:
   - image: registry.redhat.io/rhtas/rhtas-operator-bundle@sha256:e869a652262b658be1aac86a91a7dc92c3b118fa932f5402e16e1edf21b2a090
     schema: olm.bundle
   - image: registry.redhat.io/rhtas/rhtas-operator-bundle@sha256:333ac33f55c5ae60fb89b4d0d856d4cbf615f39d34c0dcdf4fc0164ded72be32
+    schema: olm.bundle
+  - image: registry.redhat.io/rhtas/rhtas-operator-bundle@sha256:a4abed2d1972d01f8501156f40431fc961e0de431a4ef3438e1e49dd66649ef0
+    name: rhtas-operator.v1.4.6
     schema: olm.bundle
 schema: olm.template.basic
