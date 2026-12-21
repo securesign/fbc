@@ -8,7 +8,7 @@ entries:
       - name: policy-controller-operator.v1.0.2
         replaces: policy-controller-operator.v1.0.1
       - name: policy-controller-operator.v1.1.0
-        replaces: policy-controller-operator.v1.0.5
+        replaces: policy-controller-operator.v1.0.6
         skipRange: '>=1.0.0 <1.1.0'
       - name: policy-controller-operator.v1.0.3
         replaces: policy-controller-operator.v1.0.2
@@ -28,6 +28,8 @@ entries:
       - name: policy-controller-operator.v1.1.4
         replaces: policy-controller-operator.v1.1.3
         skipRange: '>=1.0.0 <1.1.4'
+      - name: policy-controller-operator.v1.0.6
+        replaces: policy-controller-operator.v1.0.5
     name: stable
     package: policy-controller-operator
     schema: olm.channel
@@ -41,9 +43,8 @@ entries:
         replaces: policy-controller-operator.v1.0.3
       - name: policy-controller-operator.v1.0.5
         replaces: policy-controller-operator.v1.0.4
-      - name: policy-controller-operator.v1.1.4
+      - name: policy-controller-operator.v1.0.6
         replaces: policy-controller-operator.v1.0.5
-        skipRange: '>=1.0.0 <1.1.4'
     name: stable-v1.0
     package: policy-controller-operator
     schema: olm.channel
@@ -58,6 +59,9 @@ entries:
       - name: policy-controller-operator.v1.1.3
         replaces: policy-controller-operator.v1.1.2
         skipRange: '>=1.0.0 <1.1.3'
+      - name: policy-controller-operator.v1.1.4
+        replaces: policy-controller-operator.v1.1.3
+        skipRange: '>=1.0.0 <1.1.4'
     name: stable-v1.1
     package: policy-controller-operator
     schema: olm.channel
@@ -70,6 +74,8 @@ entries:
   - image: registry.redhat.io/rhtas/policy-controller-operator-bundle@sha256:46da951aa23f38721c520bcc9f43752b9f612eb71735421e81218368a8e73607
     schema: olm.bundle
   - image: registry.redhat.io/rhtas/policy-controller-operator-bundle@sha256:7e9e7dc347b78ebe7d5dccfd4332bfa1eec5760893539ec95c58d262062456da
+    schema: olm.bundle
+  - image: registry.redhat.io/rhtas/policy-controller-operator-bundle@sha256:1fdfea9600912eabec9ab53fb85af749a25aa06070f5786aafd1461386a83ad8
     schema: olm.bundle
   - image: registry.redhat.io/rhtas/policy-controller-operator-bundle@sha256:43fb5fe102219bd26574aaedc9ca515861bab03b7a9b4a5b93416d66619e403e
     schema: olm.bundle
